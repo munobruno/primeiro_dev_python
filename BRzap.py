@@ -1,12 +1,5 @@
 
 
-
-
-
-
-
-#Framework >> biblioteca com regras especificas
-
 # Criar o BRzap
 
 # Titulo: BRzap
@@ -99,4 +92,5 @@ def main(pagina):
     pagina.add(botao_iniciar)
 
 # rodar seu aplicativo 
+
 ft.app(main, view=ft.WEB_BROWSER) 
